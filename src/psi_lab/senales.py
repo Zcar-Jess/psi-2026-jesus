@@ -3,6 +3,7 @@ import numpy as np
 
 
 def senoidal(f,fs,duracion,amplitud=1.0, fase=0.0):
+    """Genera una señal senoidal y devuelve sus muestras."""
     n = round(fs * duracion)  # Numero de muestras
     t = np.arange(n) / fs  # Instantes de muestreo
     return t, amplitud * np.sin(2 * np.pi * f * t + fase)
